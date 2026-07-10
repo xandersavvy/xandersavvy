@@ -1,7 +1,7 @@
 # Hi there I am [Souvik Ghosh](https://xandersavvy.github.io/) 👋
 
 - 💻 I am an early professional trying to head start and stay relevant in IT industry,
-- I am in my early twenties now , you can see about me , here - [https://xandersavvy.github.io/about](https://xandersavvy.github.io/about)
+- I am in my early twenties now , you can see about me , here - [https://xandersavvy.github.io/about](https://xandersavvy.github.io/)
 
 - - - - 
 [![Twitter Follow](https://img.shields.io/twitter/follow/xandersouvik?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https://github.com/Souvik_Ghosh&screen_name=Souvik_Ghosh)
