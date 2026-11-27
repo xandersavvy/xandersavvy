@@ -1,61 +1,48 @@
-# Hi there I am [Souvik Ghosh](https://xandersavvy.github.io/) 👋
+# Hi there, I'm [Souvik Ghosh](https://xandersavvy.github.io/) 👋
 
-- 💻 I am an early professional trying to head start and stay relevant in IT industry,
-- I am in my early twenties now , you can see about me , here - [https://xandersavvy.github.io/about](https://xandersavvy.github.io/)
+**SDET & Full-Stack Automation Engineer @ IBM Consulting** · *Playwright · Selenium · Java · CI/CD · Salesforce*
 
-- - - - 
-[![Twitter Follow](https://img.shields.io/twitter/follow/xandersouvik?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https://github.com/Souvik_Ghosh&screen_name=Souvik_Ghosh)
+- 🧪 **3+ years at IBM Consulting** building test automation frameworks from scratch for **Johnson & Johnson** (Salesforce Experience Cloud & Health Cloud) and **AT&T** (Spring Boot microservices).
+- ⚡ Automated **250+ E2E test cases**, led **Selenium → Playwright** migrations, and cut regression execution time by **~60%** through parallel execution and reusable components.
+- 🏆 Recognised with **2 IBM Awards** (IBM Growth Award & Successful Deal Signing Award), **ISTQB CTFL**, and **33 Credly badges**.
+- 📍 Originally from **Sodepur, Kolkata** · Working across **Kolkata & Bangalore, India**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-xandersavvy.github.io-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://xandersavvy.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-xandersavvy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xandersavvy)
+[![Email](https://img.shields.io/badge/Email-xandersavy%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xandersavy@gmail.com)
 
+---
 
-- - - -
+## 🛠️ Tech Stack & QA Engineering
 
- - 🛠 Skills - 
-     - ![C#](https://img.shields.io/badge/-csharp-gray?style=flat-circle&logo=csharp) ![dotnet](https://img.shields.io/badge/-dotnet-gray?style=flat-circle&logo=dotnet) ![](https://img.shields.io/badge/-spring-gray?style=flat-circle&logo=spring) ![TypeScript](https://img.shields.io/badge/-typescript-gray?style=flat-circle&logo=typescript) ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow?style=flat-circle&logo=javascript) ![HTML5](https://img.shields.io/badge/-HTML5-yellow?style=flat-circle&logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-yellow?style=flat-circle&logo=css3) ![React](https://img.shields.io/badge/-react-gray?style=flat-circle&logo=react) ![Mui](https://img.shields.io/badge/-mui-gray?style=flat-circle&logo=mui) ![Bootstrap](https://img.shields.io/badge/-bootstrap-gray?style=flat-circle&logo=bootstrap) 
-    
-     - ![Java](https://img.shields.io/badge/-Java-gray?style=flat-circle&logo=java) ![GoLang](https://img.shields.io/badge/-go-white?style=flat-circle&logo=go) ![Python](https://img.shields.io/badge/-python-white?style=flat-circle&logo=python) ![C++](https://img.shields.io/badge/-C++-blue?style=flat-circle&logo=c%2B%2B)
-     
-     - ![Docker](https://img.shields.io/badge/-Docker-blue?style=flat-circle&logo=Docker) 
+- **Test Automation & APIs:** Playwright · Selenium WebDriver · REST Assured · TestNG · Cucumber · JUnit · REST · SOAP/WSDL · GraphQL · Postman
+- **Languages & Data:** Java · TypeScript · JavaScript · Python · SQL · MySQL · MongoDB · SOQL/SOSL
+- **Cloud, Enterprise & DevOps:** Salesforce Experience & Health Cloud · LWC · Jenkins · GitHub Actions · Maven · Docker · Podman · Kubernetes · Linux · Git
 
-     - ![VS Code](https://img.shields.io/badge/-VSCode-blue?style=flat-circle&logo=VSCode) ![Intelli JIDEA](https://img.shields.io/badge/-IntelliJIDEA-black?style=flat-circle&logo=IntelliJIDEA) ![Markdown](https://img.shields.io/badge/-Markdown-black?style=flat-circle&logo=markdown)
+---
 
-     - ![Git](https://img.shields.io/badge/-Git-yellow?style=flat-circle&logo=git)![Shell](https://img.shields.io/badge/-Shell-red?style=flat-circle&logo=shell)![Linux](https://img.shields.io/badge/-Linux-gray?style=flat-circle&logo=Linux) ![](https://img.shields.io/badge/-GitHub-black?style=flat-circle&logo=GitHub)
+## 💼 Experience Highlights
 
-     - ![MongoDB](https://img.shields.io/badge/-MongoDB-blue?style=flat-circle&logo=MongoDB)  ![Mysql](https://img.shields.io/badge/-Mysql-white?style=flat-circle&logo=mysql) 
+- **IBM Consulting (Apr 2023 – Present) — SDET (Full-Stack Automation)**
+  - Built end-to-end automation frameworks in Java, Playwright, Selenium, TestNG, Cucumber, and REST Assured, plus Salesforce utilities (SOQL/SOSL helpers, auth modules, batch/integration checks, and LWC contributions).
+  - Automated **100+ production defect fixes and regression scenarios** across Spring Boot microservices, REST/SOAP/GraphQL APIs, Jenkins pipelines, and Linux/Kubernetes logs.
+- **Artificial Brix / Dilsay Care (Nov 2021 – Jun 2022) — Founding Member (Full-Stack & Product)**
+  - Helped take an early-stage mental health & wellness product from zero to one—covering full-stack development, deployments, client feedback, and small team coordination.
 
+---
 
-- - - - 
-- 🏢 Work Experience
-  - Currently I am working in IBM as an Software Engineer
+## 🚀 Featured Projects & Tools
 
+- **[AI-Powered Playwright Automation (POC)](https://xandersavvy.github.io/)** — Integrated IBM BOB with Playwright via Model Context Protocol (MCP) for AI-driven test generation and self-healing locators.
+- **[TestResultMaker](https://github.com/xandersavvy/TestResultMaker)** — Desktop app that turns manual QA execution data into structured reports to cut reporting overhead.
+- **[VS Algo](https://xandersavvy.github.io/)** — Interactive browser visualiser for stepping through sorting, search, and graph algorithms.
+- **[ContentBoard Blog App](https://github.com/xandersavvy/ContentBoard-Blog-App)** — CRUD and authentication web app built with Java, Spring Boot, Spring JPA, MySQL, and jQuery.
+- **[Movie Database App (.NET)](https://github.com/xandersavvy/Db-Movie-App-DotNet)** — CRUD and search application built with .NET / ASP.NET and SQL Server.
+- **[E-Commerce Platform](https://github.com/xandersavvy/myecom)** — Full-stack e-commerce application covering catalogue, cart, checkout, and order flows.
+- **Browser & QA Utilities:** Built tools like **ChromeDriver Finder** and **USA Test Addresses** on [xandersavvy.github.io](https://xandersavvy.github.io/) to speed up local test setup and form-fill automation.
 
+---
 
-- - - - 
+## 📫 Connect
 
-- 🌱 In my own github Projects Working On / recently worked On
-
-    **[Crud and login App](https://github.com/xandersavvy/ContentBoard-Blog-App)**  - A CRUD app with authentication though  i have to implement jwt and password encryptionand working on that , made using JAVA , Spring Boot, SPring JPA , MYSQL , Jquery for the frontend.
-
-    **[Movie DataBase App](https://github.com/xandersavvy/Db-Movie-App-DotNet)**  - A CRUD app with authentication made using .Net , MSSQL SERVER
-
-    **[MarkDown Blog](https://github.com/xandersavvy/mdBook)**  - A simple multi user  Mark Down Blog App . Made it using NodeJS , TypeScript , Express , MUI etc.
-
-    **[Ecommerce Backend](https://github.com/xandersavvy/myecom)** - A Ecommerce Backend using Express
-
-    **[Product Stock and information App](https://github.com/xandersavvy/Final-YearProject-NiT)**  - Final Year Project of My College , A product stalk , billing and employee management App
-
-    and many more projects...
-
-- - - -
-
-- 📝  Connect with me -
-    If you have a potential opportunity for me , please feel free to email me on **[savyxander7@gmail.com](mailto://savyxander7@gmail.com)**   . I am not that much active on any social medias.
-
-
-
-
-- - - -
-<div style="display:flex;justify-content:center;align-items:center;width:100%;height:auto;">
-<a style="display:flex;justify-content:center;align-items:center;width:100%;height:auto;" href="https://app.daily.dev/xandersavy"><img width="200"  style="margin:2px;width:90%;" src="./devcard.png"  alt="Souvik Ghosh's Dev Card"/></a>
-</div>
-- - - -
+Open to roles, technical discussions, and collaborations in test automation, QA engineering, and software development. Reach out anytime at **[xandersavy@gmail.com](mailto:xandersavy@gmail.com)** or explore more on **[xandersavvy.github.io](https://xandersavvy.github.io/)**.
